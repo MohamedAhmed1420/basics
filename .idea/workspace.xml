@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ab279d17-3c40-4e83-a468-1bd098027f01" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin File" />
+        <option value="Kotlin Class" />
+      </list>
+    </option>
+  </component>
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.5806104505893073E-4" />
+      <entry key="MS500" value="0.1915774950259729" />
+      <entry key="S2" value="0.6615857199541187" />
+      <entry key="S5" value="0.8476903712291856" />
+      <entry key="S10" value="0.923566615913824" />
+      <entry key="S30" value="1.2147260742733679" />
+      <entry key="S60" value="1.965477981968773" />
+      <entry key="M2" value="3.780384252047912" />
+      <entry key="M5" value="10.897252933336446" />
+      <entry key="M10" value="24.161173606974742" />
+      <entry key="M15" value="35.837994279513325" />
+      <entry key="M30" value="58.66588016674782" />
+      <entry key="H1" value="78.37653850241732" />
+      <entry key="H2" value="91.64414030450399" />
+      <entry key="H4" value="99.38898405887088" />
+      <entry key="D1" value="106.50018021413639" />
+      <entry key="W1" value="107.78409430913146" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000372566166" />
+      <entry key="S2" value="1.0247059098943747" />
+      <entry key="S5" value="1.22758528650861" />
+      <entry key="S10" value="1.481198426886171" />
+      <entry key="S30" value="2.0208860572658303" />
+      <entry key="S60" value="2.5760588946670486" />
+      <entry key="M2" value="3.321910226788784" />
+      <entry key="M5" value="6.152910440008319" />
+      <entry key="M10" value="11.194209450101651" />
+      <entry key="M15" value="15.265601807316486" />
+      <entry key="M30" value="22.743171788466327" />
+      <entry key="H1" value="28.93488880003935" />
+      <entry key="H2" value="33.02244797881123" />
+      <entry key="H4" value="35.386760808358716" />
+      <entry key="D1" value="37.54591117641341" />
+      <entry key="W1" value="37.934658396742385" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.612725054150514E-4" />
+      <entry key="MS500" value="0.2758769645842732" />
+      <entry key="S2" value="1.1745957986931765" />
+      <entry key="S5" value="1.7572537371275145" />
+      <entry key="S10" value="2.1870831976648795" />
+      <entry key="S30" value="3.126597868259797" />
+      <entry key="S60" value="4.4665897983990295" />
+      <entry key="M2" value="7.039966154538391" />
+      <entry key="M5" value="16.975995796399854" />
+      <entry key="M10" value="35.27780045318732" />
+      <entry key="M15" value="51.030187689906555" />
+      <entry key="M30" value="81.35189875992769" />
+      <entry key="H1" value="107.27413068019715" />
+      <entry key="H2" value="124.645010285061" />
+      <entry key="H4" value="134.76410063018034" />
+      <entry key="D1" value="144.0440197496192" />
+      <entry key="W1" value="145.7184533789622" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NQkIb0u5BDP5dna3Cyudd3hWe2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Kotlin.AssignGradesKt.executor": "Run",
+    "Kotlin.CalculateEvenKt.executor": "Run",
+    "Kotlin.ContainsValueKt.executor": "Run",
+    "Kotlin.CountGeneralKt.executor": "Run",
+    "Kotlin.GetMinKt.executor": "Run",
+    "Kotlin.GetSecondSmallestKt.executor": "Run",
+    "Kotlin.ReverseArrayKt.executor": "Run",
+    "Kotlin.SelectionSortKt.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/windo/IdeaProjects/basics/src/Main.kt"
+  }
+}]]></component>
+  <component name="RunManager" selected="Kotlin.SelectionSortKt">
+    <configuration name="AssignGradesKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="AssignGradesKt" />
+      <module name="basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CalculateEvenKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CalculateEvenKt" />
+      <module name="basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CountGeneralKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CountGeneralKt" />
+      <module name="basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ReverseArrayKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ReverseArrayKt" />
+      <module name="basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SelectionSortKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="SelectionSortKt" />
+      <module name="basics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Kotlin.SelectionSortKt" />
+        <item itemvalue="Kotlin.CountGeneralKt" />
+        <item itemvalue="Kotlin.ReverseArrayKt" />
+        <item itemvalue="Kotlin.AssignGradesKt" />
+        <item itemvalue="Kotlin.CalculateEvenKt" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ab279d17-3c40-4e83-a468-1bd098027f01" name="Changes" comment="" />
+      <created>1797186601109</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797186601109</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="kotlin-line">
+          <url>file://$PROJECT_DIR$/src/Main.kt</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
